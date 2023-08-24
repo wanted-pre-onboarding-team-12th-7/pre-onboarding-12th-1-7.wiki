@@ -12,9 +12,11 @@ onChange 이벤트를 사용하거나, readOnly 속성을 주거나, defaultChec
 onClick 이벤트로 값을 핸들링한다면 초깃값이 없을 수 있는 경우를 방지하기 위해 warning 을 보내는 것으로 보입니다.
 
 따라서 다음과 같이 사용하는 것이 맞습니다.
+```
 <input type="checkbox" checked={false} onChange={handleChange} /> (O)
 <input type="checkbox" checked={false} onClick={handleClick} /> (X)
 <input type="checkbox" defaultChecked={false} onClick={handleClick} /> (O)
+```
 
 +) input의 value, defaultValue 도 checked, defaultChecked 와 마찬가지입니다!
 
